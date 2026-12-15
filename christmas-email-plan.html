@@ -65,6 +65,7 @@ button:focus-visible{outline:3px solid var(--frost);outline-offset:2px}
 .lead{font-weight:600;font-size:17px;line-height:1.3}
 .note{font-size:15px;line-height:1.45}
 .quiet{margin-top:14px;padding:18px;border:1.5px dashed var(--line);border-radius:12px;color:var(--mute)}
+.offer{display:inline-block;margin-top:12px;padding:6px 14px;border-radius:8px;background:var(--c);color:light-dark(#fff,#0b1411);font:700 clamp(18px,2.4vw,22px)/1.2 Fraunces,Georgia,serif}
 .hide{display:none}
 .checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px;padding:0;margin:16px 0 0;list-style:none}
 .checks li{border-top:1px solid var(--line);padding-top:10px}
@@ -88,7 +89,7 @@ footer{background:var(--panel)}
 <nav class="strip" id="strip" aria-label="Days"></nav>
 <div class="key">
 <span><i style="background:#1f6b50"></i>Christmas</span>
-<span><i style="background:#c41e3a"></i>Boxing Day Sale</span>
+<span><i style="background:#c41e3a"></i>Boxing Day Sale: up to 50% off sitewide</span>
 <span><i style="background:#2a6fc0"></i>January Sale</span>
 <span><i class="r" style="border-radius:50%"></i>Ruby send</span>
 <span><i class="m" style="border-radius:50%"></i>Mia send</span>
@@ -108,7 +109,7 @@ footer{background:var(--panel)}
 <footer class="band"><div class="wrap">
 <h2 style="font-size:28px">Still to confirm</h2>
 <ul class="checks">
-<li><b>Discount levels and offer products</b>Not set yet for either sale.</li>
+<li><b>Discount levels</b>Boxing Day Sale is up to 50% off sitewide. January Sale discounts and the offer products are not set yet.</li>
 <li><b>27–30 Dec and 1–3 Jan</b>Planned as three sends a day, the same as launch day.</li>
 <li><b>"Ends soon" timing</b>Starts the day before each sale ends. Remove it if you only want urgency on the final day.</li>
 <li><b>4 Jan PM</b>The sale leads instead of the diffuser bundle because it's the last day. Switch back if you'd rather keep the alternating pattern.</li>
@@ -132,19 +133,19 @@ am(DB,OP,'No delivery messaging. Soft Boxing Day teaser banner.'),
 ev('Festive message and offer products',DB,'Teaser banner: "Something special is coming on the 26th…". Keep sale details back.')]},
 {id:'d24',n:24,mo:'Dec',wd:'Thursday',off:1},
 {id:'d25',n:25,mo:'Dec',wd:'Friday',off:1}]},
-{id:'boxing',name:'Boxing Day Sale',intro:'Go big on discounts and offers. AM and PM lead with the sale, with the diffuser bundle second. Evenings are all about the discounts.',days:[
-{id:'d26',n:26,mo:'Dec',wd:'Saturday',msg:'The Boxing Day Sale is live',sub:'Launch day. Big, bold sale hero image with the discounts up front.',sends:[
-am(BX+' is live',DB,'Lead with the discounts.'),
-pm(BX,DB,'Best offers and top products.'),
-ev('Heavy discounts',null,'Discounts only: product grids with offer prices.',1)]},
-{id:'d27',n:27,mo:'Dec',wd:'Sunday',msg:'The Boxing Day Sale is still on',sub:'Suggested product focus: best sellers.',sends:[am(BX,DB,'"Still on" messaging.'),pm(BX,DB,'Feature best sellers on offer.'),ev('Heavy discounts',null,'Discount-led.',1)]},
-{id:'d28',n:28,mo:'Dec',wd:'Monday',msg:'More to save in the Boxing Day Sale',sub:'Suggested product focus: candles.',sends:[am(BX,DB,'"Still on" messaging.'),pm(BX,DB,'Feature candles on offer.'),ev('Heavy discounts',null,'Discount-led.',1)]},
-{id:'d29',n:29,mo:'Dec',wd:'Tuesday',msg:'The Boxing Day Sale ends soon',sub:'Suggested product focus: diffusers.',sends:[am(BX,DB,'Introduce "ends soon".'),pm(BX,DB,'Feature diffusers on offer.'),ev('Heavy discounts',null,'Discount-led, "ends soon".',1)]},
-{id:'d30',n:30,mo:'Dec',wd:'Wednesday',msg:'The Boxing Day Sale ends tomorrow',sub:'Suggested product focus: gift sets.',sends:[am(BX,DB,'"Ends tomorrow."'),pm(BX,DB,'Feature gift sets on offer.'),ev('Heavy discounts',null,'"Last full day tomorrow."',1)]},
+{id:'boxing',name:'Boxing Day Sale',intro:'Up to 50% off sitewide. Go big on discounts and offers. AM and PM lead with the sale, with the diffuser bundle second. Evenings are all about the discounts.',days:[
+{id:'d26',n:26,mo:'Dec',wd:'Saturday',msg:'The Boxing Day Sale is live',sub:'Launch day. Big, bold sale hero image with "up to 50% off sitewide" front and centre.',sends:[
+am(BX+' is live: up to 50% off sitewide',DB,'Lead with the discounts.'),
+pm(BX+': up to 50% off',DB,'Best offers and top products.'),
+ev('Heavy discounts: up to 50% off sitewide',null,'Discounts only: product grids with offer prices.',1)]},
+{id:'d27',n:27,mo:'Dec',wd:'Sunday',msg:'The Boxing Day Sale is still on',sub:'Suggested product focus: best sellers.',sends:[am(BX+': up to 50% off',DB,'"Still on" messaging.'),pm(BX+': up to 50% off',DB,'Feature best sellers on offer.'),ev('Heavy discounts: up to 50% off sitewide',null,'Discount-led.',1)]},
+{id:'d28',n:28,mo:'Dec',wd:'Monday',msg:'More to save in the Boxing Day Sale',sub:'Suggested product focus: candles.',sends:[am(BX+': up to 50% off',DB,'"Still on" messaging.'),pm(BX+': up to 50% off',DB,'Feature candles on offer.'),ev('Heavy discounts: up to 50% off sitewide',null,'Discount-led.',1)]},
+{id:'d29',n:29,mo:'Dec',wd:'Tuesday',msg:'The Boxing Day Sale ends soon',sub:'Suggested product focus: diffusers.',sends:[am(BX+': up to 50% off',DB,'Introduce "ends soon".'),pm(BX+': up to 50% off',DB,'Feature diffusers on offer.'),ev('Heavy discounts: up to 50% off sitewide',null,'Discount-led, "ends soon".',1)]},
+{id:'d30',n:30,mo:'Dec',wd:'Wednesday',msg:'The Boxing Day Sale ends tomorrow',sub:'Suggested product focus: gift sets.',sends:[am(BX+': up to 50% off',DB,'"Ends tomorrow."'),pm(BX+': up to 50% off',DB,'Feature gift sets on offer.'),ev('Heavy discounts: up to 50% off sitewide',null,'"Last full day tomorrow."',1)]},
 {id:'d31',n:31,mo:'Dec',wd:'Thursday',msg:'Last day: the Boxing Day Sale ends tonight',sub:'Urgency builds through the day.',sends:[
-am('Last day of the '+BX,DB,'"Final day" messaging.'),
-pm('Ends tonight',DB,'Urgency builds. Countdown timer if possible.'),
-ev('Final hours: heavy discounts',null,'Strongest urgency: "Last chance, ends at midnight".',1)]}]},
+am('Last day of the '+BX+': up to 50% off',DB,'"Final day" messaging.'),
+pm('Ends tonight: up to 50% off',DB,'Urgency builds. Countdown timer if possible.'),
+ev('Final hours: up to 50% off sitewide',null,'Strongest urgency: "Last chance, ends at midnight".',1)]}]},
 {id:'jan',name:'January Sale',intro:'The sale and the diffuser bundle take turns to lead the AM and PM sends. Evenings are always heavy on discounts.',days:[
 {id:'j1',n:1,mo:'Jan',wd:'Friday',msg:'The January Sale starts now',sub:'Launch day.',sends:[am(JS+' launches',DB,'Big launch message.'),pm(DB,JS,'Diffuser bundle leads.'),ev('Heavy discounts',null,'Discount-led.',1)]},
 {id:'j2',n:2,mo:'Jan',wd:'Saturday',msg:'The January Sale continues',sub:'Diffuser bundle leads the morning.',sends:[am(DB,JS,'Diffuser bundle leads.'),pm(JS,DB,'Sale leads.'),ev('Heavy discounts',null,'Discount-led.',1)]},
@@ -154,6 +155,7 @@ am('Last day of the '+JS,DB,'"Final day" messaging.'),
 pm('Ends tonight',DB,'Urgency builds. Countdown timer if possible.'),
 ev('Final hours: heaviest discounts',null,'Strongest urgency of the whole campaign.',1)]}]}];
 
+const OF={boxing:'Up to 50% off sitewide'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const card=(s,ph)=>`<div class="card ${s.heavy?'heavy':''}" data-o="${s.o}">
 <div class="top"><span>${s.t}</span><span class="who ${s.o}"><i>${s.o[0]}</i>${s.o}</span></div>
@@ -161,7 +163,7 @@ const card=(s,ph)=>`<div class="card ${s.heavy?'heavy':''}" data-o="${s.o}">
 ${s.sec?`<div><span class="lbl">Secondary</span>${esc(s.sec)}</div>`:''}
 <div class="note">${esc(s.note)}</div></div>`;
 const day=(d,ph)=>d.off?`<section class="day off" id="${d.id}"><div class="when">${d.wd} ${d.n} ${d.mo}</div><div class="quiet">No sends. Merry Christmas.</div></section>`:
-`<section class="day ${ph}" id="${d.id}"><div class="when">${d.wd} ${d.n} ${d.mo}</div><h3>${esc(d.msg)}</h3><p class="sub">${esc(d.sub)}</p>
+`<section class="day ${ph}" id="${d.id}"><div class="when">${d.wd} ${d.n} ${d.mo}</div><h3>${esc(d.msg)}</h3>${OF[ph]?`<div class="offer">${OF[ph]}</div>`:''}<p class="sub">${esc(d.sub)}</p>
 <div class="sends">${d.sends.map(s=>card(s,ph)).join('')}</div></section>`;
 document.getElementById('plan').innerHTML=phases.map((p,i)=>`<div class="phase ${p.id}" style="${i?'margin-top:56px':''}"><h2 style="color:var(--c)">${p.name}</h2><p>${p.intro}</p>${p.days.map(d=>day(d,p.id)).join('')}</div>`).join('');
 document.getElementById('strip').innerHTML=phases.flatMap(p=>p.days.map(d=>`<a href="#${d.id}" class="${d.off?'off':p.id}"><b>${d.n}</b><span class="mo">${d.mo}</span><span class="dots">${(d.sends||[]).map(s=>`<i class="${s.o==='Ruby'?'r':'m'}"></i>`).join('')}</span></a>`)).join('');
