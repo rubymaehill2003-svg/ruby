@@ -122,14 +122,14 @@ const DB='Diffuser bundle',BX='Boxing Day Sale',JS='January Sale',OP='Offer prod
 const S=(t,o,lead,sec,note,heavy)=>({t,o,lead,sec,note,heavy});
 const am=(l,s,n)=>S('AM','Ruby',l,s,n),pm=(l,s,n)=>S('PM','Ruby',l,s,n),ev=(l,s,n,h)=>S('Evening','Mia',l,s,n,h);
 const phases=[
-{id:'xmas',name:'Christmas push',intro:'Festive look throughout. Get last orders in before the delivery cut-off at 12pm on the 23rd, then send a warm Merry Christmas and a light teaser for Boxing Day.',days:[
-{id:'d22',n:22,mo:'Dec',wd:'Tuesday',msg:'Last chance for Christmas delivery',sub:'Every send says: order by 12pm tomorrow (Wednesday 23rd).',sends:[
-am(DB+' as the go-to gift',OP,'Last delivery reminder at the top of the email.'),
-pm(DB,OP,'Make the cut-off more urgent: "Order by 12pm tomorrow".'),
-ev(OP,DB,'Final push: "Less than 24 hours to order in time for Christmas".')]},
+{id:'xmas',name:'Christmas push',intro:'Festive look throughout. Get last orders in before the delivery cut-off at 12pm on the 22nd, then send a warm Merry Christmas and a light teaser for Boxing Day.',days:[
+{id:'d22',n:22,mo:'Dec',wd:'Tuesday',msg:'Last chance for Christmas delivery',sub:'Order by 12pm today. The morning send carries the deadline. From the afternoon send onwards, delivery messaging stops.',sends:[
+am(DB+' as the go-to gift',OP,'Last delivery deadline at the top: "Order by 12pm today for Christmas delivery".'),
+pm(DB,OP,'Cut-off has passed, so no delivery messaging. Festive look.'),
+ev(OP,DB,'Festive look. No delivery messaging.')]},
 {id:'d23',n:23,mo:'Dec',wd:'Wednesday',msg:'Merry Christmas from us',sub:'Warm and festive. A small banner hints that something is coming on the 26th.',sends:[
-am(DB,OP,'"Last chance: order by 12pm today." Soft Boxing Day teaser banner.'),
-ev('Festive message and offer products',DB,'Cut-off has passed, so no delivery messaging. Teaser banner: "Something special is coming on the 26th…". Keep sale details back.')]},
+am(DB,OP,'No delivery messaging. Soft Boxing Day teaser banner.'),
+ev('Festive message and offer products',DB,'Teaser banner: "Something special is coming on the 26th…". Keep sale details back.')]},
 {id:'d24',n:24,mo:'Dec',wd:'Thursday',off:1},
 {id:'d25',n:25,mo:'Dec',wd:'Friday',off:1}]},
 {id:'boxing',name:'Boxing Day Sale',intro:'Go big on discounts and offers. AM and PM lead with the sale, with the diffuser bundle second. Evenings are all about the discounts.',days:[
