@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refer a friend: free gift box plan</title>
+<meta name="claude:search" content="A step-by-step plan for moving Valentte's Mention Me refer-a-friend reward from 15% off to a free best-selling gift box. It covers the Bloomreach pop-up, the two referral email flows, the 15% footer banner in the other automation flows, imagery, email layouts and new copy, with a week-by-week strip along the top and a filter by area. Also known as a referral programme relaunch plan or work plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141210);--ink:light-dark(#212121,#f1ece4);--mute:light-dark(#5e5a54,#b3ab9f);
+--panel:light-dark(#f4ede3,#211d19);--line:light-dark(#e3d9cb,#3a332b);
+--sage:light-dark(#4f6b55,#9cc3a4);--gold:light-dark(#8a6a2c,#e0bf7a);--orange:#ffa220;--rose:light-dark(#a8443a,#f08f84);
+--head:#212121;--cream:#f4ede3}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Mulish,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--head);color:var(--cream)}
+header h1{font-size:clamp(36px,5.4vw,56px)}
+header p{margin:12px 0 0;max-width:66ch;color:#d9cfc1}
+.stats{display:flex;flex-wrap:wrap;gap:12px 36px;margin-top:28px}
+.stats div{font-size:14px;color:#d9cfc1;max-width:20ch}
+.stats b{display:block;font:700 44px/1 "Cormorant Garamond",Georgia,serif;color:#fff}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:32px}
+.strip a{display:flex;flex-direction:column;gap:4px;padding:12px;border-radius:8px;color:#fff;text-decoration:none;font-size:14px;line-height:1.25}
+.strip a b{font:700 22px/1 "Cormorant Garamond",Georgia,serif}
+.strip a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.w1{--c:var(--gold)}.w2{--c:var(--sage)}.w3{--c:var(--rose)}.w4{--c:light-dark(#3f5f7a,#8fb6d6)}.w5{--c:light-dark(#6a4a7a,#c6a3d8)}
+.strip a.w1{background:#8a6a2c}.strip a.w2{background:#4f6b55}.strip a.w3{background:#a8443a}.strip a.w4{background:#3f5f7a}.strip a.w5{background:#6a4a7a}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar span{font-size:14px;color:var(--mute);margin-right:4px}
+button{font:600 15px Mulish,system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+section.blk{margin-top:56px}
+section.blk:first-child{margin-top:0}
+.blk>h2{font-size:clamp(30px,3.8vw,40px)}
+.blk>p.intro{color:var(--mute);margin:6px 0 0;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:18px}
+.card{background:var(--panel);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.card h3{font-size:24px}
+.card .big{font:700 40px/1 "Cormorant Garamond",Georgia,serif;color:var(--rose)}
+.card p{margin:0;font-size:15px}
+.week{margin-top:36px;border-top:3px solid var(--c);padding-top:18px}
+.week .when{font-size:14px;font-weight:700;color:var(--c)}
+.week h3{font-size:clamp(30px,4vw,44px);color:var(--c);margin-top:4px}
+.week .sub{margin:8px 0 0;font-size:17px;font-weight:600;max-width:72ch}
+.tasks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;margin-top:18px}
+.task{background:var(--panel);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--mute)}
+.who{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:4px 10px 4px 6px;border-radius:14px;font-weight:700;background:#fbeec6;color:#5a4100}
+.who i{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;background:#e2a50f;color:#2b1f00}
+.lead{font-weight:700;font-size:17px;line-height:1.3}
+.task ul{margin:0;padding-left:18px;font-size:15px;line-height:1.45}
+.task li+li{margin-top:4px}
+.done{font-size:14px;border-top:1px solid var(--line);padding-top:8px;color:var(--mute)}
+.done b{color:var(--ink)}
+.hide{display:none}
+/* pop-up mock */
+.mocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:18px;align-items:start}
+.mock .lbl{font-size:14px;font-weight:700;margin-bottom:8px;display:block}
+.pop{width:min(100%,320px);border-radius:8px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.25);position:relative;color:#212121}
+.pop.old{background:linear-gradient(135deg,#e9e2d8,#cfc6ba);padding:40px 20px;text-align:center}
+.pop.old::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.65)}
+.pop.old>*{position:relative}
+.pop.old h6{font:700 12px Roboto,Arial,sans-serif;letter-spacing:.2em;margin:0 0 8px}
+.pop.old p{font:700 26px/1.3 "Share Tech",Arial,sans-serif;margin:0 0 14px}
+.pop.old a{display:inline-block;background:#ffa222;border-radius:100px;padding:9px 20px;font:700 16px Roboto,Arial,sans-serif;color:#000;text-decoration:none}
+.pop.new{background:#f4ede3}
+.pop.new .img{height:150px;background:linear-gradient(160deg,#fdfbf7 0,#e9eee6 60%,#c9d6c6 100%);display:grid;place-items:end center;padding-bottom:14px}
+.box{width:120px;height:64px;background:#fff;border-radius:3px;box-shadow:0 6px 12px rgba(0,0,0,.15);position:relative;display:grid;place-items:center;font:600 11px "Cormorant Garamond",serif;letter-spacing:.15em}
+.box::before{content:"";position:absolute;inset:0 auto 0 52%;width:7px;background:#3a3a3a}
+.box::after{content:"";position:absolute;inset:44% 0 auto 0;height:7px;background:#3a3a3a}
+.pop.new .txt{padding:16px 20px 20px;text-align:center}
+.pop.new small{font:600 13px Mulish,sans-serif;display:block;margin-bottom:4px}
+.pop.new h4{font:700 26px/1.1 "Cormorant Garamond",serif;margin:0 0 6px}
+.pop.new p{font:400 14px/1.4 Mulish,sans-serif;margin:0 0 14px}
+.pop.new a{display:inline-block;background:#ffa220;border-radius:100px;padding:10px 22px;font:700 15px Mulish,sans-serif;color:#212121;text-decoration:none}
+.pop .x{position:absolute;top:6px;right:10px;font-size:16px;color:#555;z-index:1}
+/* email wireframe */
+.wire{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;margin-top:18px;align-items:start}
+.mail{border:1.5px solid var(--line);border-radius:10px;overflow:hidden;background:var(--bg)}
+.mail div{padding:10px 14px;font-size:14px;border-bottom:1px solid var(--line)}
+.mail div:last-child{border-bottom:0}
+.mail .hero{background:linear-gradient(160deg,#fdfbf7,#dfe8dc);color:#212121;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end}
+.mail .gift{background:var(--panel)}
+.mail .cta{text-align:center}
+.mail .cta span{display:inline-block;background:var(--orange);color:#212121;border-radius:100px;padding:8px 18px;font-weight:700}
+.mail b{display:block}
+.mail small{color:var(--mute)}
+ol.why{margin:0;padding-left:20px}code{overflow-wrap:anywhere}
+ol.why li{margin-top:8px}
+@media(max-width:760px){.wire{grid-template-columns:minmax(0,1fr)}}
+/* tables */
+.scroll{overflow-x:auto;margin-top:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--mute);font-weight:700}
+td:first-child{font-weight:700;white-space:nowrap}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:18px}
+.two h3{font-size:26px}
+.two ul{padding-left:18px;margin:8px 0 0}
+.two li{margin-top:6px}
+.yes h3{color:var(--sage)}.no h3{color:var(--rose)}
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 28px;padding:0;margin:16px 0 0;list-style:none}
+.checks li{border-top:1px solid var(--line);padding-top:10px}
+.checks b{display:block}
+footer{background:var(--panel)}
+@media(max-width:600px){.strip{grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.strip a{padding:8px 4px;font-size:11px}.strip a b{font-size:15px}.strip span.t{display:none}
+table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mute);font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Refer a friend: from 15% off to a free gift box</h1>
+<p>Everything that has to change in Bloomreach when the Mention Me reward moves to a free best-selling gift box for the referrer and the friend. It covers the pop-up, the two referral flows, the 15% banner in every other flow, new images, new email layouts and new wording. Ruby owns every task. Everything is built in drafts and goes live on the same day, so nobody sees 15% and the gift box at the same time.</p>
+<div class="stats">
+<div><b>1</b>pop-up to redesign and re-target</div>
+<div><b>15</b>referral flow emails to rebuild (10 to the friend, 5 to the referrer)</div>
+<div><b>12</b>other emails that promote 15% in their copy</div>
+<div><b>~230</b>emails across 6 flows with the baked-in "get 15% Off!" footer banner</div>
+</div>
+<nav class="strip" id="strip" aria-label="Weeks"></nav>
+</div>
+</header>
+
+<div class="bar"><div class="wrap">
+<span>Show</span>
+<button data-f="all" aria-pressed="true">Everything</button>
+<button data-f="Set-up" aria-pressed="false">Set-up</button>
+<button data-f="Images" aria-pressed="false">Images</button>
+<button data-f="Pop-up" aria-pressed="false">Pop-up</button>
+<button data-f="Emails" aria-pressed="false">Emails</button>
+</div></div>
+
+<main class="band"><div class="wrap">
+
+<section class="blk" id="found">
+<h2>What's live now and what's wrong with it</h2>
+<p class="intro">Taken from the live Bloomreach pop-up and the email content of every Mention Me and post-purchase flow (read-only, 17 December 2026).</p>
+<div class="grid" id="found-grid"></div>
+</section>
+
+<section class="blk" id="plan">
+<h2>The plan, week by week</h2>
+<p class="intro">The weeks are suggested and start once the January Sale is over. Each card says what "done" looks like.</p>
+<div id="weeks"></div>
+</section>
+
+<section class="blk" id="popup">
+<h2>The pop-up: lead with the gift, and show it less often</h2>
+<p class="intro">"Pop ups - 4 - MentionMe" shows to anyone who bought in the last 90 days, on every page, as soon as they scroll, with no cap on how often. In the last 30 days it showed 31,673 times, got 226 clicks (0.7%) and was closed 17,527 times (55%).</p>
+<div class="mocks">
+<div class="mock"><span class="lbl">Now</span>
+<div class="pop old"><span class="x">✕</span><h6>WELCOME BACK RUBY</h6><p>Refer a friend and get 15% off...EACH!</p><a>❤️ SHARE THE LOVE ❤️</a></div>
+<p style="font-size:14px;color:var(--mute);max-width:40ch">A photo of two women handing over a gift box sits under a 65% white wash, so the box is barely visible. The fonts are off-brand (Roboto and Share), and the heading is shouty capitals with an emoji button.</p></div>
+<div class="mock"><span class="lbl">Proposed</span>
+<div class="pop new"><span class="x">✕</span><div class="img"><div class="box">VALENTTE</div></div><div class="txt"><small>Welcome back, Ruby</small><h4>Share Valentte, get a free gift box</h4><p>Give a friend one of our best-selling gift boxes with their first order, and we'll send you one too.</p><a>Refer a friend</a></div></div>
+<p style="font-size:14px;color:var(--mute);max-width:40ch">The gift box photo goes on top with no wash over it. Below it sits a cream text panel in the email fonts (Cormorant Garamond and Mulish), with the same orange button as the emails. It is drawn here as a sketch; the real photo comes from the new shoot.</p></div>
+</div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Setting</th><th>Now</th><th>Change to</th></tr></thead>
+<tbody id="pop-rows"></tbody></table></div>
+</section>
+
+<section class="blk" id="layout">
+<h2>One email layout for every referral email</h2>
+<p class="intro">The two live tests use different templates. Test A is cluttered with category grids. Test B is more on-brand, but much of its copy is baked into images. Rebuild all 15 emails on one layout with live text. In each email, change only the hero, the angle and the middle section.</p>
+<div class="wire">
+<div class="mail" aria-label="Email layout sketch">
+<div><b>Logo and 3-link nav</b><small>Gift Boxes · Home Fragrance · Best Sellers. Remove the "Offers" link to /sale/.</small></div>
+<div class="hero"><b>Hero image, no baked text</b><small>Bright home, open gift box. Live headline underneath.</small></div>
+<div><b>Live headline and 2–3 lines</b><small>Personal: names the friend, says what they've been given.</small></div>
+<div class="gift"><b>"Your gift" panel</b><small>Gift box packshot · what's inside · how to claim in 3 steps · code box · real expiry date</small></div>
+<div class="cta"><span>Claim my free gift box</span></div>
+<div><b>Middle section (changes per email)</b><small>3 bestsellers, reviews, our story or the "share again" link</small></div>
+<div><b>Trust row</b><small>Handmade in Cheshire · reviews · 90-day guarantee</small></div>
+<div><b>Footer with the new refer-a-friend banner</b><small>One reusable block</small></div>
+</div>
+<div>
+<h3 style="font-size:28px">Why this layout</h3>
+<ol class="why">
+<li><b>Show the reward.</b> Today the gift box only appears in one small product card (in email 2). The packshot should be in every email, because the reward is a thing now, not a number.</li>
+<li><b>One button, one destination.</b> Buttons currently go to the diffuser page, best sellers or /sale/. Send every "claim" button to one landing page that shows the box and explains how to claim it.</li>
+<li><b>Live text, not baked text.</b> Copy in images can't be changed without new artwork, and people with images turned off don't see it. Only the pictures should be images.</li>
+<li><b>Real expiry.</b> Use Mention Me's <code>event.coupon_expiry</code> instead of working out a date from the trigger time. Referrer email 3 currently adds 7 days instead of 14, so it shows the day it's sent as the expiry date.</li>
+<li><b>Don't put the reward field in a sentence.</b> Copy like <code>{{ event.referee_reward }} off</code> would read "a free gift box off". Write the gift box into the copy, and drop the '15%' fallback.</li>
+<li><b>Mobile first.</b> Use a single column, 16px body text and a full-width button on mobile.</li>
+</ol>
+</div>
+</div>
+</section>
+
+<section class="blk" id="copy-friend">
+<h2>New wording: emails to the friend</h2>
+<p class="intro">Flow: "MentionMe - Customer Who Received Referral Discount". Keep the timing (days 1, 2, 4, 5 and 6) and the checks for no purchase and email consent. The friend has 7 days to claim. <code>{{friend}}</code> is the referrer's first name, with "Your friend" as the fallback.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Email</th><th>Subject and preview</th><th>Headline and angle</th><th>Hero image</th><th>Button</th></tr></thead><tbody id="friend-rows"></tbody></table></div>
+</section>
+
+<section class="blk" id="copy-ref">
+<h2>New wording: emails to the referrer</h2>
+<p class="intro">Flow: "MentionMe - Customer Who Sent Referral Discount". Keep the timing (days 1, 4, 7, 10 and 13). These people are already customers, so don't use "join them" copy written for new customers. Email 3 changes job and asks them to share again, because every new friend means another gift box.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Email</th><th>Subject and preview</th><th>Headline and angle</th><th>Hero image</th><th>Button</th></tr></thead><tbody id="ref-rows"></tbody></table></div>
+</section>
+
+<section class="blk" id="images">
+<h2>Imagery: one bright, year-round shoot built around the gift box</h2>
+<p class="intro">This follows section 2 of the Mention Me Campaign Changes doc: a bright, fresh home in daylight with greenery, and a reed diffuser, a candle and an open best-selling gift box clearly in shot.</p>
+<div class="two">
+<div class="yes"><h3>Use</h3><ul id="img-yes"></ul></div>
+<div class="no"><h3>Stop using</h3><ul id="img-no"></ul></div>
+</div>
+<div class="scroll"><table class="stack"><thead><tr><th>Shot</th><th>What's in it</th><th>Used for</th><th>Size</th></tr></thead><tbody id="shots"></tbody></table></div>
+</section>
+
+</div></main>
+
+<footer class="band"><div class="wrap">
+<h2 style="font-size:32px">Still to confirm</h2>
+<ul class="checks" id="checks"></ul>
+</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const found=[
+['31,673','Pop-up shows in 30 days','Only 226 clicks (0.7%), while 17,527 people closed it. It shows on every page, to every customer from the last 90 days, the moment they scroll.'],
+['~230','Emails with a baked-in "get 15% Off!" banner','The refer-a-friend footer strip is a saved row or pasted HTML, not a shared block, so it sits separately in Welcome, both post-purchase flows, First to Second Purchase, Review Request and the referrer flow.'],
+['15','Referral emails built around a code','Every email says "Use code… when you spend £40", "Redeem your 15% off" or "What will you save on?". The 15% is also typed into preheaders and headings, and is the fallback in the Test B emails.'],
+['12','Other emails that sell "15% for you, 15% for them"','These are dedicated refer-a-friend emails in the two post-purchase flows (e.g. "15% for you. 15% for them. 🎁"). Two of their images have 15% baked in.'],
+['8','Bugs to fix while rebuilding','Free delivery at £50 shown next to a £40 minimum spend. A gift box image with the wrong alt text and link. One button pointing to /sale/. A subject line with no fallback. "Next order" written to new customers. A 7-day expiry calculation in a 14-day flow. Logos with empty alt text. A post-purchase "Share Valentte" button with no link.'],
+['4','Draft flows that can\'t be used','"Referee Offer Reminder" is empty. The three "Initiative" drafts still contain Bloomreach\'s starter template, with shoe images and example.com links.']];
+document.getElementById('found-grid').innerHTML=found.map(([n,h,p])=>`<div class="card"><span class="big">${n}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join('');
+
+const T=(area,lead,items,done)=>({area,lead,items,done});
+const weeks=[
+{id:'w1',cls:'w1',wk:'Week 1',date:'w/c 4 Jan',short:'Decide and set up',msg:'Lock the offer and set up Mention Me',sub:'Nothing gets written until the mechanics are fixed. Every email, the pop-up and the T&Cs depend on these answers.',tasks:[
+T('Set-up','Confirm how the gift box works',['Which box: one set box (e.g. the White Neroli & Lemon Best Selling Gift Box) or the customer\'s choice of scent','Who gets it: the friend with their first order, and the referrer once per friend who orders','Minimum spend (currently £40) and how long each person has to claim (currently 7 days for the friend and 14 for the referrer)','How it\'s claimed: a code that adds the box free at checkout, or added automatically','Stock and cost per box at the expected volume'],'<b>Done when</b> the answers are added to section 1 of the Mention Me doc'),
+T('Set-up','Change the reward in Mention Me',['Switch both rewards to the gift box','Check what the reward and coupon code fields now send to Bloomreach: <code>referee_reward</code>, <code>referrer_reward</code>, <code>coupon_code</code> and <code>coupon_expiry</code>','Update the on-site screens and Mention Me emails using the new wording in section 3 of the doc','Update the T&Cs'],'<b>Done when</b> a test referral sends the new values to Bloomreach (still in test mode)'),
+T('Set-up','Build a claim landing page',['One page that shows the gift box, what\'s inside and the 3 claim steps','Every "claim" button in emails and the pop-up points here'],'<b>Done when</b> the page is live but hidden from site navigation'),
+T('Images','Brief and book the shoot',['Use the shot list below','Meanwhile, pick stand-in images from the 2027 Image Library\'s Gift Boxes folder in Dropbox'],'<b>Done when</b> the shoot is booked and the stand-in images are picked')]},
+{id:'w2',cls:'w2',wk:'Week 2',date:'w/c 11 Jan',short:'Pop-up and banner',msg:'New pop-up and one new footer banner',sub:'These are seen most often, so they come first. Both stay off until launch day.',tasks:[
+T('Pop-up','Rebuild the pop-up as a copy',['Duplicate "Pop ups - 4 - MentionMe" and keep the original running until launch','Apply the new copy, image, fonts and settings from the pop-up table below','Keep <code>?situation=bloomreach_weblayer</code> on the link so Mention Me still tracks it'],'<b>Done when</b> the draft is checked in preview on desktop and mobile'),
+T('Images','Make the new refer-a-friend footer banner',['Gift box icon plus live-style text: "Share the love: refer a friend and you both get a free gift box →"','Alt text: "Refer a friend and you both get a free gift box"','Make two versions: a Bee saved row for the drag-and-drop emails and an HTML snippet for the coded emails'],'<b>Done when</b> both versions are saved and named "[Current] Footer – Refer a friend (gift box)"'),
+T('Images','Design the "Your gift" panel',['Gift box packshot, what\'s inside, 3 claim steps, code box and expiry','Built once in the email layout and reused in all 15 emails'],'<b>Done when</b> it\'s signed off in Figma')]},
+{id:'w3',cls:'w3',wk:'Week 3',date:'w/c 18 Jan',short:'Referral flows',msg:'Rebuild the two Mention Me flows',sub:'Make a copy of each flow and build 5 emails per flow on the one new layout. Use the live A/B results to decide what to test next.',tasks:[
+T('Emails','Friend flow: 5 emails',['Copy "MentionMe - Customer Who Received Referral Discount"','Check the Test A vs Test B results before choosing what to keep, then rebuild on the new layout with the friend wording below','Run one new A/B test: gift box packshot hero vs bright home lifestyle hero','Use <code>event.coupon_expiry</code> for the expiry date and remove the "£6 off" line and the 15% fallback'],'<b>Done when</b> test sends of all 5 emails are checked on mobile and desktop'),
+T('Emails','Referrer flow: 5 emails',['Copy "MentionMe - Customer Who Sent Referral Discount"','Rebuild on the new layout with the referrer wording below','Fix the email 3 expiry date, the £50 vs £40 clash and the empty logo alt text','Email 3 asks them to share again, using <code>customer.mention_me_referrer_share_link</code>'],'<b>Done when</b> test sends of all 5 emails are checked'),
+T('Emails','Tidy the drafts',['Archive the empty "MentionMe - Referee Offer Reminder"','Archive the three "Initiative" drafts (starter template with shoe images), or keep only their field names for reference'],'<b>Done when</b> only the two rebuilt flows are left')]},
+{id:'w4',cls:'w4',wk:'Week 4',date:'w/c 25 Jan',short:'Other flows',msg:'Remove 15% from every other flow',sub:'This is the biggest job by volume. Work through it flow by flow, in drafts or copies where you can.',tasks:[
+T('Emails','Swap the footer banner in ~230 emails',['Welcome Flow (62 emails), Post Purchase First Time (88), Post Purchase Returning (58), First to Second Purchase (2), Review Request (5) and the referrer flow','Replace "Footer32" and the coded "Share the love" banner with the new block, and update the alt text','Keep a checklist of node numbers per flow so nothing is missed'],'<b>Done when</b> a search for "15%" in each flow\'s emails finds no refer-a-friend mentions'),
+T('Emails','Rewrite 12 dedicated refer-a-friend emails',['First Time Purchasers: Diffusers Day 7 (node 335), Day 13 (357), Candles Day 0 (1302/1303)','Returning: 2x Email 14 (1000, which also needs its button link fixed), 3x Email 14 (1317), Email 19 (1338/1339), 3x Email 28 (1372), 3x Email 1 (1270/1268), 3x Email 2 (827)','New wording: "Give a friend a free gift box, and get one for yourself"','Replace the two images with 15% baked in (Week 5 Post-Purchase 01 and PromoBanners A16)'],'<b>Done when</b> every subject, preview and body is free of 15%'),
+T('Emails','Keep what already works',['Diffusers Day 28 (463) and 2x Email 28 (1212) use reward-free images ("Who comes to mind?", "For Mum / For the Bestie"). Only the copy needs updating, and a gift box shot would make them stronger'],'<b>Done when</b> the copy is updated')]},
+{id:'w5',cls:'w5',wk:'Week 5',date:'w/c 1 Feb',short:'Launch and measure',msg:'Go live on one day, then measure',sub:'The reward, the pop-up, both flows and the banner swap all go live together, so customers never see both offers at once.',tasks:[
+T('Set-up','Launch day checklist',['Switch the Mention Me reward live','Start the new pop-up and stop the old one','Start the two new flows and stop the old ones (people already in the old flows finish on the 15% wording, which is fine because their code is still 15%)','Publish the edited flows and the landing page'],'<b>Done when</b> a real test referral works end to end: pop-up, sharing, the friend\'s first email, then the referrer\'s first email'),
+T('Set-up','Measure for 4 weeks',['Pop-up click rate vs the 0.7% baseline, and close rate vs 55%','Number of referrals and friend first orders vs the 4 weeks before launch (from the Mention Me dashboard)','Claim rate in each flow, and opens and clicks per email','The winner of the hero image A/B test'],'<b>Done when</b> the results are added to the Mention Me doc')]}];
+
+document.getElementById('strip').innerHTML=weeks.map(w=>`<a href="#${w.id}" class="${w.cls}"><b>${w.wk}</b><span>${w.date}</span><span class="t">${w.short}</span></a>`).join('');
+document.getElementById('weeks').innerHTML=weeks.map(w=>`<div class="week ${w.cls}" id="${w.id}"><div class="when">${w.wk} · ${w.date}</div><h3>${esc(w.msg)}</h3><p class="sub">${esc(w.sub)}</p><div class="tasks">${w.tasks.map(t=>`<div class="task" data-a="${t.area}"><div class="top"><span>${t.area}</span><span class="who"><i>R</i>Ruby</span></div><span class="lead">${esc(t.lead)}</span><ul>${t.items.map(i=>`<li>${i}</li>`).join('')}</ul><div class="done">${t.done}</div></div>`).join('')}</div></div>`).join('');
+
+const pop=[
+['Heading','WELCOME BACK {{ first_name | upper }}, with no fallback, so it shows "WELCOME BACK " when the name is missing','Welcome back, {{ first_name | title }}, falling back to "Welcome back"'],
+['Main line','Refer a friend and get 15% off...EACH!','Share Valentte, get a free gift box'],
+['Supporting line','None','Give a friend one of our best-selling gift boxes with their first order, and we\'ll send you one too.'],
+['Button','❤️ SHARE THE LOVE ❤️','Refer a friend'],
+['Image','Two women handing over a gift box, behind a 65% white wash','An open best-selling gift box in a bright room, uncovered, above a cream text panel'],
+['Fonts and colours','Roboto and Share, black text, orange #ffa222','Cormorant Garamond headline, Mulish body, cream #F4EDE3 panel, charcoal text, email orange button'],
+['Who sees it','Anyone who bought in the last 90 days','Bought 7–90 days ago (so the order has arrived), and has not already registered with Mention Me'],
+['When','As soon as they scroll, on any page','After 2 page views or 20 seconds. Not on refer-a-friend, basket or checkout (as now), or the new claim page'],
+['How often','No cap set','Once per visit at most. Not again for 14 days after someone closes it'],
+['Test','None','A/B test the gift box image against the current lifestyle image']];
+document.getElementById('pop-rows').innerHTML=pop.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+const row=r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b><br>${esc(r[2])}</td><td><b>${esc(r[3])}</b><br>${esc(r[4])}</td><td>${esc(r[5])}</td><td>${esc(r[6])}</td></tr>`;
+const friend=[
+['1 · day 1','{{friend}} has sent you a gift 🎁','A free best-selling gift box with your first order.','A gift from {{friend}}','"{{friend}} loves Valentte and thought you would too. So with your first order, we\'ll add one of our best-selling gift boxes, free. Handmade in Cheshire and wrapped by our team." Then the "Your gift" panel.','New shoot: open gift box in a bright room. Stand-in: B1 hallway shot with the baked text removed.','Claim my free gift box'],
+['2 · day 2','What\'s inside your free gift box','And three bestsellers to start your first order.','Here\'s what {{friend}} sent you','Shows what\'s inside the box, then 3 bestsellers to choose a first order from. Replaces "What will you save on?"','Gift box packshot (the White Neroli & Lemon Best Selling Gift Box is already in use).','Choose my first order'],
+['3 · day 4','Why {{friend}} chose Valentte','"What\'s that beautiful smell?"','Guests notice. It fills the house.','Reviews and proof points as live text: 1 million+ customers, 350,000+ five-star reviews. The gift panel is repeated below.','Sunny hallway with a diffuser (B3 hero, baked text removed).','Claim my free gift box'],
+['4 · day 5','Made by hand in Cheshire, wrapped for you','Your free gift box is still waiting.','From a London kitchen table to your home','The founder story in 2 lines, the 4 making steps as live text, then the gift panel with the expiry date.','Hands wrapping a gift box (new shoot). Replace the warehouse pallets photo.','Claim my free gift box'],
+['5 · day 6','Your free gift box ends tomorrow','Claim it with your first order before {{ coupon_expiry }}.','Last chance to claim {{friend}}\'s gift','Short: one line, the gift panel and the date. Use the real expiry only, with no countdown.','Gift box packshot.','Claim before it ends']];
+const ref=[
+['1 · day 1','Thank you! Your free gift box is ready 🎁','{{friend}} just placed their first order.','Thank you for sharing Valentte','"{{friend}} has placed their first order, so as a thank you, here\'s one of our best-selling gift boxes, free." Then the gift panel.','Hand-to-hand handover (A1 hero image, which already says "Now it\'s time to enjoy your reward").','Claim my gift box'],
+['2 · day 4','What\'s inside your gift box','Add it to your next order.','Your thank-you gift, unwrapped','What\'s inside the box, then 3 bestsellers to pair it with. Replaces the £50 free delivery strip that clashes with the £40 minimum.','Gift box packshot.','Add it to my next order'],
+['3 · day 7','Share again, get another gift box','Every friend who orders means another one for you.','Who else would love Valentte?','The "For Mum / For the Bestie / For your work friend" idea, with their share link. The gift claim reminder goes lower down.','Sage "Who comes to mind?" images (already reward-free).','Share with a friend'],
+['4 · day 10','Your gift box is still waiting','Claim it before {{ coupon_expiry }}.','Don\'t forget your thank-you','A reminder with the expiry date and 3 bestsellers.','Sage wall with the gift box (A4 hero, page 57).','Claim my gift box'],
+['5 · day 13','Last chance to claim your free gift box','It ends on {{ coupon_expiry }}.','Your gift box ends soon','Short: the gift panel and the date. The button goes to the claim page, not /sale/.','Gift box packshot.','Claim before it ends']];
+document.getElementById('friend-rows').innerHTML=friend.map(row).join('');
+document.getElementById('ref-rows').innerHTML=ref.map(row).join('');
+
+const yes=['The open gift box, so the reward is visible, ideally with a reed diffuser and candle beside it','Bright natural daylight, fresh greenery and real rooms (hallway, kitchen, living room)','Hands giving or receiving, which matches the "share" idea','Images from one shoot, so the pop-up, emails and banner match','Stand-ins until then: the Best Selling Gift Box packshot, A4 hero (page 57), A5 hero (sage wall with gift box), A1 hand-to-hand shot, and the Gift Boxes folder of the 2027 Image Library'];
+const no=['Anything with 15% baked in (footer banners, Week 5 Post-Purchase 01, PromoBanners A16)','Seasonal shots: "essence of summer" Lemongrass banner, Mediterranean terrace hero, Christmas','Stock-looking lifestyle shots (two women in a kitchen) and the basket of gift bags on the Mention Me screens','Warehouse pallets in the "how it\'s made" panel','Headlines and buttons baked into images, and rose clip-art scent headers'];
+document.getElementById('img-yes').innerHTML=yes.map(i=>`<li>${esc(i)}</li>`).join('');
+document.getElementById('img-no').innerHTML=no.map(i=>`<li>${esc(i)}</li>`).join('');
+const shots=[
+['Hero','Open gift box on a console in a bright hallway, with a diffuser, candle and greenery','Pop-up, friend email 1, Mention Me "Offer" screen','960 × 1260 desktop image, cropped for email'],
+['Packshot','Gift box open on white, with every product inside visible','"Your gift" panel in all 15 emails, claim page','Square, plus 600 px wide for email'],
+['Handover','Two pairs of hands passing the wrapped box','Referrer email 1, the Mention Me forwarded email, the share screen','Email header 1200 × 600'],
+['Wrapping','Hands tying the ribbon on a box in the Cheshire workshop','Friend email 4','Email header'],
+['Banner','The box with its ribbon, tight crop on cream','The new refer-a-friend footer banner','1080 × 455 banner']];
+document.getElementById('shots').innerHTML=shots.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+
+const checks=[
+['Exact gift box and contents','The emails say "what\'s inside". Confirm the contents and whether there is one scent or a choice.'],
+['Minimum spend and claim window','£40 and 7 days (friend) / 14 days (referrer) today. The email timing assumes these stay.'],
+['How the box is added','Code at checkout or added automatically. This decides whether the code box stays in the emails.'],
+['What Mention Me sends','Check the reward fields after the switch, so no email can read "a free gift box off".'],
+['People already in the old flows','They keep their 15% code until it expires, so let the old flows finish rather than editing them live.'],
+['Launch week','Week 5 is suggested. Move it if gift box stock or the shoot isn\'t ready, and keep everything on one launch day.']];
+document.getElementById('checks').innerHTML=checks.map(([b,t])=>`<li><b>${esc(b)}</b>${esc(t)}</li>`).join('');
+
+const btns=[...document.querySelectorAll('.bar button')];
+const apply=f=>{btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===f));document.querySelectorAll('.task').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.a!==f));try{localStorage.setItem('rafplan-f',f)}catch(e){}};
+btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));
+let saved='all';try{saved=localStorage.getItem('rafplan-f')||'all'}catch(e){}
+apply(saved);
+}
+</script>
+</body>
+</html>
